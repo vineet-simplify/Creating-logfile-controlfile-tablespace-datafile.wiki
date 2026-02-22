@@ -11,6 +11,6 @@
 
 <img width="1154" height="529" alt="adding logfile member and group" src="https://github.com/user-attachments/assets/e21db7aa-9d4b-45b8-b91b-dff4ed2944aa" />
 
-5.We can create add one more member also in same group but the size will same of both the members.
+5.We can add one more member also in same group but the size will same of both the members.
 
 <img width="1003" height="543" alt="add one more logfile member in same group" src="https://github.com/user-attachments/assets/7b26e962-d961-417d-87e5-a3e6cf4101a9" />
