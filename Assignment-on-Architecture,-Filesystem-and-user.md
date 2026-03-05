@@ -1,7 +1,11 @@
 1. How to check SGA size.
-by startup process we can see size of sga
+
+ by startup process we can see size of sga
+
 <img width="1920" height="922" alt="sga sizes" src="https://github.com/user-attachments/assets/60070634-d927-4eee-8868-f97ac92e7bda" />
+
 or
+
 <img width="400" height="128" alt="sga size" src="https://github.com/user-attachments/assets/1511f1c7-1e7e-48ce-8e82-5f669fc52f8a" />
 
 2. How to check database up/running
