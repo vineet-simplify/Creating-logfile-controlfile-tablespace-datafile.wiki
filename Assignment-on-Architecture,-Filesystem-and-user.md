@@ -9,6 +9,16 @@ or
 <img width="400" height="128" alt="sga size" src="https://github.com/user-attachments/assets/1511f1c7-1e7e-48ce-8e82-5f669fc52f8a" />
 
 2. How to check database up/running
+
+ In linux we can check
+
+<img width="645" height="125" alt="database running" src="https://github.com/user-attachments/assets/02b11950-5d02-48dd-bad5-b27614056235" />
+
+ In Sql we can check
+
+<img width="590" height="120" alt="database running 1" src="https://github.com/user-attachments/assets/659f0769-b70d-4666-a45c-e6aa295aa40a" />
+
+
 3. How to check Processes up/running
 4. How to check Tablespace size
 5. How to resize datafile
